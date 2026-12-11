@@ -1,35 +1,63 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
+  <meta charset="UTF-8">
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+  <!-- ESSENCIAL PARA CELULAR -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Faculdade Bom Preço</title>
+  <title>Dashboard IntelectusTI</title>
 
-    <meta name="robots" content="noindex, follow">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
-    <meta http-equiv="refresh"
-          content="0; url=https://moodle.intelectusti.com.br/">
+    html,
+    body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+    }
 
-    <link rel="canonical"
-          href="https://moodle.intelectusti.com.br/">
+    .container {
+      width: 100%;
+      height: 100vh;
+      overflow: hidden;
+    }
 
-    <script>
-        window.location.replace(
-            "https://moodle.intelectusti.com.br/"
-        );
-    </script>
+    iframe {
+      display: block;
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* CELULAR */
+    @media (max-width: 768px) {
+      .container {
+        width: 100vw;
+        height: 100dvh;
+      }
+
+      iframe {
+        width: 100vw;
+        height: 100dvh;
+      }
+    }
+  </style>
 </head>
 
 <body>
-    <p>
-        Redirecionando para a Faculdade Bom Preço...
-        <a href="https://moodle.intelectusti.com.br/">
-            Clique aqui se não for redirecionado.
-        </a>
-    </p>
+
+  <div class="container">
+    <iframe
+      src="moodle.intelectusti.com.br"
+      allowfullscreen>
+    </iframe>
+  </div>
+
 </body>
 </html>
